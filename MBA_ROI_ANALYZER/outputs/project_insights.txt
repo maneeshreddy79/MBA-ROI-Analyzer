@@ -1,9 +1,0 @@
-Inputs: current salary 8.0 LPA, growth 8.0%
-Highest ROI: FMS Delhi at 1300.00% (fees 2 lakh)
-Outliers by IQR rule: FMS Delhi
-Highest ROI excluding outliers: IIM Calcutta at 108.70%
-Colleges with package at or below current salary: Jaipuria, IPE Hyderabad, SCMS Cochin, RVS Institute, Christ University
-Tier 1: median ROI 95.0%, median payback 1.05 yrs (13 colleges)
-Tier 1.5: median ROI 66.7%, median payback 1.50 yrs (3 colleges)
-Tier 2: median ROI 24.7%, median payback 4.08 yrs (12 colleges)
-Tier 2.5: median ROI 0.0%, median payback 8.50 yrs (8 colleges)
